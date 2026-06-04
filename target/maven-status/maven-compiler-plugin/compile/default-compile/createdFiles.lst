@@ -1,0 +1,5 @@
+com\ysawwan\springbootapp\models\Student.class
+com\ysawwan\springbootapp\controllers\StudentController.class
+com\ysawwan\springbootapp\services\StudentService.class
+com\ysawwan\springbootapp\repositories\StudentRepository.class
+com\ysawwan\springbootapp\SpringbootappApplication.class
