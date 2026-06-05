@@ -2,6 +2,9 @@ package com.ysawwan.springbootapp.services;
 
 import com.ysawwan.springbootapp.models.Student;
 import com.ysawwan.springbootapp.repositories.StudentRepository;
+
+import lombok.NonNull;
+
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
@@ -23,7 +26,7 @@ public class StudentService {
         return student.orElse(null);
     }
 
-    public void saveStudent(Student student) {
+    public void saveStudent(@NonNull Student student) {
         repository.save(student);
     }
 
